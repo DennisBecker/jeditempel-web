@@ -16,6 +16,6 @@
     "tailwindcss": "^4.1.13"
   },
   "devDependencies": {
-    "netlify-cli": "^23.0.0"
+    "netlify-cli": "^27.0.0"
   }
 }
